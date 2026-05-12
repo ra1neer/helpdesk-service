@@ -1,0 +1,6 @@
+C:\Users\fahre\OneDrive\Рабочий стол\helpdesk-service\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\fahre\OneDrive\Рабочий стол\helpdesk-service\obj\Debug\net10.0\helpdesk-service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fahre\OneDrive\Рабочий стол\helpdesk-service\obj\Debug\net10.0\helpdesk-service.AssemblyInfoInputs.cache
+C:\Users\fahre\OneDrive\Рабочий стол\helpdesk-service\obj\Debug\net10.0\helpdesk-service.AssemblyInfo.cs
+C:\Users\fahre\OneDrive\Рабочий стол\helpdesk-service\obj\Debug\net10.0\helpdesk-service.csproj.CoreCompileInputs.cache
+C:\Users\fahre\OneDrive\Рабочий стол\helpdesk-service\obj\Debug\net10.0\helpdesk-service.MvcApplicationPartsAssemblyInfo.cache

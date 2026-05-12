@@ -1,0 +1,45 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "helpdesk-service", "helpdesk-service.csproj", "{4079ECDF-5220-F233-2C02-EB9D98EF13EE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tickets-service", "tickets-service", "{0AEB0468-58E2-D964-8313-E773010C14AA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "operators-service", "operators-service", "{ACE876DF-4F3A-1523-175C-968CA0A41C1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sla-service", "tickets-service\operators-service\sla-service\sla-service.csproj", "{0415D0C1-E4AD-9A87-4F60-95B42C8ADCF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SLAService", "tickets-service\operators-service\SLAService\SLAService.csproj", "{D61582F7-36F9-EF0E-0177-76EC489D68F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4079ECDF-5220-F233-2C02-EB9D98EF13EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4079ECDF-5220-F233-2C02-EB9D98EF13EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4079ECDF-5220-F233-2C02-EB9D98EF13EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4079ECDF-5220-F233-2C02-EB9D98EF13EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0415D0C1-E4AD-9A87-4F60-95B42C8ADCF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0415D0C1-E4AD-9A87-4F60-95B42C8ADCF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0415D0C1-E4AD-9A87-4F60-95B42C8ADCF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0415D0C1-E4AD-9A87-4F60-95B42C8ADCF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D61582F7-36F9-EF0E-0177-76EC489D68F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D61582F7-36F9-EF0E-0177-76EC489D68F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D61582F7-36F9-EF0E-0177-76EC489D68F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D61582F7-36F9-EF0E-0177-76EC489D68F6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{ACE876DF-4F3A-1523-175C-968CA0A41C1F} = {0AEB0468-58E2-D964-8313-E773010C14AA}
+		{0415D0C1-E4AD-9A87-4F60-95B42C8ADCF3} = {ACE876DF-4F3A-1523-175C-968CA0A41C1F}
+		{D61582F7-36F9-EF0E-0177-76EC489D68F6} = {ACE876DF-4F3A-1523-175C-968CA0A41C1F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5053454F-F896-4D3C-BEE2-85AD192FC6D6}
+	EndGlobalSection
+EndGlobal
